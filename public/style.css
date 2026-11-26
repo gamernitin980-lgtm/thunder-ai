@@ -1,0 +1,145 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(ellipse, #251033, #100b19 60%, #08070d);
+  color: #f6f0ff;
+  font-family: Arial, sans-serif;
+}
+
+.shell {
+  width: min(100%, 560px);
+}
+
+.panel {
+  padding: 34px;
+  border: 1px solid #49335c;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #1d1428, #0d0a14);
+  box-shadow: 0 20px 70px #0009;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.bolt {
+  font-size: 32px;
+}
+
+.brand h1 {
+  font-size: 25px;
+  margin: 0 0 5px;
+}
+
+.brand p {
+  margin: 0;
+  color: #a99db5;
+}
+
+.primary, .secondary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  padding: 13px 18px;
+  font-weight: bold;
+  font-size: 14px;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  border: 1px solid #8d4bd5;
+  background: linear-gradient(105deg, #7735d1, #c43eae);
+}
+
+.secondary {
+  background: #17121f;
+  border-color: #403249;
+}
+
+.wide {
+  width: 100%;
+  margin-bottom: 13px;
+}
+
+.form {
+  margin-top: 18px;
+}
+
+.form label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 16px 0 8px;
+}
+
+.form input, .form textarea {
+  width: 100%;
+  background: #090710;
+  color: white;
+  border: 1px solid #493b56;
+  border-radius: 11px;
+  padding: 14px;
+  font-size: 14px;
+}
+
+.form textarea {
+  min-height: 100px;
+}
+
+.form button {
+  margin-top: 16px;
+}
+
+.divider {
+  height: 1px;
+  background: #33283d;
+  margin: 25px 0;
+}
+
+.message {
+  color: #d8b6ff;
+  font-size: 13px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.footer {
+  text-align: center;
+  color: #71677b;
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+.dashHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.application {
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #49335c;
+  border-radius: 12px;
+  background: #100c17;
+  overflow-wrap: anywhere;
+}
+
+@media(max-width:480px) {
+  .panel {
+    padding: 25px 20px;
+  }
+}
